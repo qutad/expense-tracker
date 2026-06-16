@@ -13,7 +13,7 @@ A simple browser-based expense tracker built with HTML, CSS, and JavaScript. It 
 - Store transaction history with `localStorage`
 - Responsive layout for desktop and mobile screens
 
-## Tech Stack
+## Technologies
 
 - HTML
 - CSS
@@ -28,10 +28,8 @@ No installation or build step is required.
 1. Clone or download this repository.
 2. Open `index.html` in your browser.
 
-```bash
-open index.html
-```
-Or simply double-click the index.html file.
+open index.html file.
+
 Usage
 1. Enter a transaction description.
 2. Enter an amount.
@@ -39,11 +37,7 @@ Usage
 4. Use a negative number for expenses.
 5. Click Add Transaction.
 6. Hover over a transaction and click x to delete it.
-Example:
-Salary: 2500
-Groceries: -85
-Rent: -1200
-Project Structure
+
 ```
 expense-tracker/
 ├── index.html
